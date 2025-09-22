@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rialo Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Splash Screen -->
+  <div id="splash" class="splash-screen">
+    <img src="rialo.png" alt="Splash Image" class="splash-img">
+    <h1 class="srialo1.jpgplash-title">Say Hello to Rialo!</h1>
+    <button id="startBtn" class="start-btn">Start Quiz</button>
+    <div class="splash">
+      <small>Made with ❤️ by <a href="https://x.com/Oxvague_" src>Oxvague_</a></small>
+         <div class="last">
+          <img src="vague.jpg" class="img2">
+         </div>
+    </div>
+  </div>
+
+  <!-- Quiz Container -->
+  <div id="quiz" class="quiz-container hidden">
+    <div class="quiz-header">
+      <div class="timer">
+        <svg width="60" height="60">
+          <circle r="28" cx="30" cy="30" class="timer-bg"></circle>
+          <circle r="28" cx="30" cy="30" class="timer-circle"></circle>
+        </svg>
+        <span id="timer-text">25</span>
+      </div>
+      <h2 id="question"></h2>
+    </div>
+    <div id="options" class="options"></div>
+  </div>
+
+  <!-- Result -->
+  <div id="result" class="result-screen hidden">
+    <h2>Quiz Finished 🎉</h2>
+    <p id="score"></p>
+    <button id="restartBtn" class="restart-btn">Restart Quiz</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
